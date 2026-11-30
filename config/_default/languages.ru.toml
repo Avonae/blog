@@ -10,11 +10,12 @@ contentDir = "content/ru"
   isoCode = "ru"
   rtl = false
   dateFormat = "2 January 2006"
+  description = "Иван Филинков, руководитель проектов / Delivery Manager в Тбилиси. Истории из айти, инструкции по настройке и посты об играх."
 
 [params.author]
   name = "Иван Филинков"
   image = "img/avatar.jpg"
-  headline = "Технический писатель"
+  headline = "Руководитель проектов / Delivery Manager"
   links = [
     { github = "https://github.com/Avonae" },
     { linkedin = "https://www.linkedin.com/in/filinkov-ivan" },
